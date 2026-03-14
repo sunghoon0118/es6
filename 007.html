@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+    </head>
+    <body>
+        <script>
+            const a = [1, 2, 3];
+            const b = [4, 5, 6];
+            const c = [...a, ...b];
+
+            const numbers = [1, 2, 3, 4, 5];
+            const [one, two, ...rest] = numbers;
+
+            console.log("one = " + one);
+            console.log(rest[2]);
+
+            const man1 = {
+                name: "홍길동",
+                address: "서울",
+                age: 22,
+            };
+
+            const man2 = {
+                name: "홍길만",
+                birthday: "1820-01-01",
+                gender: "남",
+            };
+
+            const man = { ...man1, ...man2 };
+            console.log(man);
+        </script>
+    </body>
+</html>
